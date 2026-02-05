@@ -1,0 +1,4 @@
+PES2UG23CS091
+To delete all unused images completely in one go, we can use:
+docker image prune -a
+This command removes all unused images, including dangling and untagged images.
